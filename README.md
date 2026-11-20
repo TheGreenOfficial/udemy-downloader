@@ -1,4 +1,4 @@
-# UDL v4.4 — Udemy Downloader
+# UDL v4.4 — Udemy Downloader (download DRM protected videos)
 
 Node.js Udemy downloader with resume support, HLS 1080p and attachment downloads.
 Built-in Widevine decryption through Chrome's CDM (Linux/WSL), plus optional
@@ -194,5 +194,5 @@ re-export `cookie.txt`; run option 4 to retry afterwards.
 
 
 ## Contributors
-deepsheek, claude, chatgpt..
-lol..
+deepsheek, claude, chatgpt.. <br>
+lol.. give it a start ig..
