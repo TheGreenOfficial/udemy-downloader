@@ -195,4 +195,4 @@ re-export `cookie.txt`; run option 4 to retry afterwards.
 
 ## Contributors
 deepsheek, claude, chatgpt.. <br>
-lol.. give it a start ig..
+lol.. give it a star ig..
