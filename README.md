@@ -191,3 +191,8 @@ re-export `cookie.txt`; run option 4 to retry afterwards.
 
 - Articles are saved as `.html`; attachments keep their original names.
 - Cookies expire ~2 weeks — re-export if you get auth errors.
+
+
+## Contributors
+deepsheek, claude, chatgpt..
+lol..
