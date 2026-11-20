@@ -1,0 +1,1 @@
+{"name":"udl","version":"4.4.0","description":"Udemy Downloader — HLS 1080p, Chrome CDM Widevine, attachments, resume","main":"udl.js","scripts":{"start":"node udl.js"},"engines":{"node":">=16"},"license":"MIT"}
